@@ -1,0 +1,10 @@
+Django==5.2.19
+asgiref==3.13.0
+sqlparse==0.6.1
+mysql-connector-python==26.10.0
+python-dotenv==1.2.2
+waitress==3.0.2
+tzdata==2026.2
+Pillow==13.0.0
+truststore==0.10.5
+whitenoise==6.12.0
